@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Sharp Objects",
+    "price": "£47.82",
+    "stock": "In stock",
+    "button_text": "Add to basket"
+  },
+  {
+    "title": "Sharp Objects",
+    "price": "£47.82",
+    "stock": "In stock",
+    "button_text": "Add to basket"
+  },
+  {
+    "title": "In a Dark, Dark Wood",
+    "price": "£19.63",
+    "stock": "In stock",
+    "button_text": "Add to basket"
+  },
+  {
+    "title": "The Past Never Ends",
+    "price": "£56.50",
+    "stock": "In stock",
+    "button_text": "Add to basket"
+  },
+  {
+    "title": "A Murder in Time",
+    "price": "£16.64",
+    "stock": "Out of stock",
+    "button_text": "Add to basket"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "field_name": "username",
+    "input_type": "text",
+    "label": "Username:",
+    "default_value": ""
+  },
+  {
+    "field_name": "password",
+    "input_type": "password",
+    "label": "Password:",
+    "default_value": ""
+  },
+  {
+    "field_name": "options",
+    "input_type": "select",
+    "label": "Choose an option:",
+    "choices": [
+      "Option 1",
+      "Option 2",
+      "Option 3"
+    ],
+    "default_value": "Option 1"
+  },
+  {
+    "field_name": "terms",
+    "input_type": "checkbox",
+    "label": "",
+    "default_value": false
+  },
+  {
+    "field_name": "input",
+    "input_type": "submit",
+    "label": "",
+    "default_value": "Submit"
+  }
+]
